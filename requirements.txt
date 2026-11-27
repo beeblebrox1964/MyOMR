@@ -1,0 +1,9 @@
+numpy
+opencv-python
+Pillow
+scikit-image
+music21
+fastapi
+uvicorn[standard]
+python-multipart
+pytest
